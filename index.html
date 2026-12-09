@@ -715,5 +715,32 @@
     s.scrollIntoView({ behavior: 'smooth', block: 'center' }); this.reset();
   });
 </script>
+
+<!-- Commentaires de la maquette : à retirer avant la publication -->
+<style>
+.cmt-row{display:flex;justify-content:flex-end;max-width:1200px;margin:1.25rem auto 0;padding:0 1.5rem}
+.cmt-btn{display:inline-flex;align-items:center;gap:.45rem;font:600 .85rem/1 'Public Sans',system-ui,sans-serif;color:#8A1F35;background:#fff;border:1.5px solid #8A1F35;border-radius:999px;padding:.55rem .95rem;text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.cmt-btn:hover{background:#8A1F35;color:#fff}
+.cmt-btn svg{width:16px;height:16px;flex:none}
+.cmt-fab{position:fixed;left:18px;bottom:18px;z-index:60;padding:.8rem 1.1rem;font-size:.92rem;background:#8A1F35;color:#fff;border-color:#8A1F35;box-shadow:0 4px 14px rgba(63,13,24,.3)}
+.cmt-fab:hover{background:#5E1424;color:#fff}
+@media (max-width:600px){.cmt-fab span{display:none}.cmt-fab{padding:.8rem}}
+</style>
+<script>
+(function(){
+  var FORM='https://docs.google.com/forms/d/e/1FAIpQLScaKzIwS153YAYeidoah2KSwhUcbki6PoF5hklj3dtxsOeDvw/viewform?usp=pp_url&entry.2023107112=';
+  var ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>';
+  var NAMES={top:"Accueil (haut de page)",session:"Bandeau Session 2027",presentation:"Présentation",candidater:"Candidater",deroulement:"Déroulement de l'année",contenus:"Connaissances à maîtriser",equipe:"Responsables et comité pédagogique",videos:"Vidéos",uness:"Plateforme UNESS et infos pratiques",faq:"Questions fréquentes",partenaires:"Partenaires",contact:"Contact"};
+  function link(label,text,cls){var a=document.createElement('a');a.href=FORM+encodeURIComponent(label);a.target='_blank';a.rel='noopener';a.className='cmt-btn'+(cls?' '+cls:'');a.innerHTML=ICON+'<span>'+text+'</span>';return a;}
+  Object.keys(NAMES).forEach(function(id){
+    var s=document.getElementById(id); if(!s) return;
+    var row=document.createElement('div'); row.className='cmt-row';
+    row.appendChild(link(NAMES[id],'Commenter cette section')); s.appendChild(row);
+  });
+  var f=document.querySelector('footer');
+  if(f){var row=document.createElement('div');row.className='cmt-row';row.style.paddingBottom='1rem';row.appendChild(link('Pied de page','Commenter cette section'));f.appendChild(row);}
+  document.body.appendChild(link('Remarque générale (logo, couleurs, présentation)','Donner mon avis','cmt-fab'));
+})();
+</script>
 </body>
 </html>
