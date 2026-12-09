@@ -725,6 +725,7 @@
 .cmt-fab{position:fixed;left:18px;bottom:18px;z-index:60;padding:.8rem 1.1rem;font-size:.92rem;background:#8A1F35;color:#fff;border-color:#8A1F35;box-shadow:0 4px 14px rgba(63,13,24,.3)}
 .cmt-fab:hover{background:#5E1424;color:#fff}
 @media (max-width:600px){.cmt-fab span{display:none}.cmt-fab{padding:.8rem}}
+a.cmt-btn,footer a.cmt-btn{color:#8A1F35!important;background:#fff!important}a.cmt-btn:hover,footer a.cmt-btn:hover{color:#fff!important;background:#8A1F35!important}a.cmt-btn.cmt-fab{color:#fff!important;background:#8A1F35!important}a.cmt-btn.cmt-fab:hover{background:#5E1424!important}
 </style>
 <script>
 (function(){
@@ -738,7 +739,7 @@
     row.appendChild(link(NAMES[id],'Commenter cette section')); s.appendChild(row);
   });
   var f=document.querySelector('footer');
-  if(f){var row=document.createElement('div');row.className='cmt-row';row.style.paddingBottom='1rem';row.appendChild(link('Pied de page','Commenter cette section'));f.appendChild(row);}
+  if(f){var row=document.createElement('div');row.className='cmt-row';row.style.paddingBottom='4.5rem';row.appendChild(link('Pied de page','Commenter cette section'));f.appendChild(row);}
   document.body.appendChild(link('Remarque générale (logo, couleurs, présentation)','Donner mon avis','cmt-fab'));
 })();
 </script>
