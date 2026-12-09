@@ -231,6 +231,12 @@
   .ask { position: fixed; right: 2rem; bottom: 0; z-index: 70; background: var(--bdx); color: #fff; font-size: .85rem; font-weight: 600; padding: .6rem 1.1rem; border-radius: 6px 6px 0 0; text-decoration: none; box-shadow: 0 -4px 16px rgba(0,0,0,.15); }
   .ask:hover { background: var(--bdx-dark); color: #fff; }
 
+
+  .brand .lk-sub { white-space: nowrap; }
+  @media (max-width: 1320px) { .brand .lk-sub { display: none; } }
+  .lockup--fst { align-items: flex-end; text-align: right; }
+  .brand .lockup--fst .lk-form { white-space: nowrap; }
+  .br-m { display: none; }
   @media (max-width: 1080px) {
     .nav { display: none; position: absolute; top: 100%; left: -1.5rem; right: -1.5rem; background: #fff; border-bottom: 1px solid var(--line); padding: 1rem 1.5rem 1.5rem; }
     .nav.is-open { display: block; }
@@ -247,6 +253,10 @@
   @media (max-width: 760px) {
     body { font-size: 16px; }
     .brand .lk-sub { display: none; }
+    .br-m { display: inline; }
+    .brand .lockup--fst .lk-form { font-size: .66rem; line-height: 1.15; }
+    .brand { gap: .55rem; }
+
     .select { display: flex; } .select select { min-width: 0; width: 100%; }
     .tiles, .figures { grid-template-columns: 1fr 1fr; }
     .split, .two, .platform, .tracks, .profiles, .steps, .videos, .videos--3, .form, .footer__top, .committee ul { grid-template-columns: 1fr; }
@@ -359,6 +369,7 @@
 <header class="header">
   <div class="wrap">
     <a class="brand" href="#top">
+      <span class="lockup lockup--fst"><span class="lk-form">Chirurgie guerre<br class="br-m"> &amp; catastrophe</span><span class="lk-smaf">FST</span></span>
       <svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true"><use href="#logo-smaf"/></svg>
       <span class="lockup"><span class="lk-form">Formation</span><span class="lk-smaf">SMAF</span></span>
       <span class="lk-sub">Chirurgie en situation<br>d'afflux massif</span>
@@ -428,11 +439,12 @@
       <div>
         <span class="tag">Présentation</span>
         <h2 class="title-bar">Une politique nationale de formation chirurgicale</h2>
-        <p class="lead">L'objectif est de former les chirurgiens à l'accueil des blessés en situation d'afflux massif et de constituer un maillage territorial efficient et opérationnel en cas de nécessité.</p>
+        <p class="lead">L'objectif est de former les chirurgiens à l'accueil et à la prise en charge chirurgicale multidisciplinaire des blessés en situation d'afflux massif. Cette formation entre dans la politique nationale de constitution d'un maillage territorial efficient et opérationnel en cas de nécessité.</p>
         <ul class="bullets">
           <li>Une formation théorique en ligne</li>
-          <li>Une formation pratique&nbsp;: apprentissage des gestes techniques sur corps</li>
+          <li>Une formation pratique&nbsp;: apprentissage des gestes techniques sur simulateurs</li>
           <li>Des mises en situation par simulation et jeu sérieux</li>
+          <li>Pour les internes de chirurgie&nbsp;: deux semestres validant la FST</li>
         </ul>
         <p class="muted">La formation permet notamment de superviser la prise en charge d'urgences traumatiques en afflux massif dans un établissement qui n'est pas un trauma center, et de participer au soutien chirurgical des forces armées en opérations extérieures.</p>
       </div>
@@ -689,7 +701,7 @@
   <div class="wrap">
     <div class="footer__top">
       <div>
-        <a class="brand" href="#top"><svg class="logo-mark logo-mark--dark" viewBox="-6 -6 112 112" aria-hidden="true"><polygon points="50,-6 106,50 50,106 -6,50" fill="#fff"/><use href="#logo-smaf" x="0" y="0" width="100" height="100"/></svg><span class="lockup"><span class="lk-form">Formation</span><span class="lk-smaf">SMAF</span></span></a>
+        <a class="brand" href="#top"><span class="lockup lockup--fst"><span class="lk-form">Chirurgie guerre<br class="br-m"> &amp; catastrophe</span><span class="lk-smaf">FST</span></span><svg class="logo-mark logo-mark--dark" viewBox="-6 -6 112 112" aria-hidden="true"><polygon points="50,-6 106,50 50,106 -6,50" fill="#fff"/><use href="#logo-smaf" x="0" y="0" width="100" height="100"/></svg><span class="lockup"><span class="lk-form">Formation</span><span class="lk-smaf">SMAF</span></span></a>
       </div>
       <div><h4>La formation</h4><ul><li><a href="#presentation">Présentation</a></li><li><a href="#candidater">Candidater</a></li><li><a href="#deroulement">Déroulement</a></li><li><a href="#equipe">Équipe</a></li></ul></div>
       <div><h4>Participants</h4><ul><li><a href="#uness">Cours en ligne</a></li><li><a href="#pratique">Infos pratiques</a></li><li><a href="#faq">Questions fréquentes</a></li><li><a href="https://ecandidat.univ-grenoble-alpes.fr" target="_blank" rel="noopener">eCandidat</a></li></ul></div>
